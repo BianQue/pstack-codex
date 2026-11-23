@@ -323,7 +323,7 @@
   "sourceFiles": [
     {
       "path": ".cursor-plugin/plugin.json",
-      "sourceSha256": "caf1667dcf11be11f7a41e801f95d6f42a713273073ed716d61a48fbbcdc6ee1",
+      "sourceSha256": "0cf5f8cddb921c7dbad84b8dcecff0c26e1173d8fe6cd4e5e0a4f760024ffc2a",
       "treatment": "host-metadata-excluded"
     },
     {
@@ -338,7 +338,7 @@
     },
     {
       "path": "README.md",
-      "sourceSha256": "cbe5a826afedbd396d9ee5845d850ccbd0f7f801fca728129fc90153ea70a015",
+      "sourceSha256": "c14d76d2ac9cb9bc9bf86f6523198324df85ab52a605a11891d2a5ba3145fa21",
       "treatment": "override"
     },
     {
@@ -503,12 +503,12 @@
     },
     {
       "path": "docs/harness/claude-code.md",
-      "sourceSha256": "5f859ef4fa39664b1ccdff521bcb15854f8805394191da509e68ce625b97cba6",
+      "sourceSha256": "289a9127a3597d7b3fbbe10c40aea4aea3f15cd5361a75be43806a07b96f634f",
       "treatment": "copied"
     },
     {
       "path": "plugin.json",
-      "sourceSha256": "656bb69215a4277e4ea67dcd2f7786bbad9d17d08e4717bb32c44ba5e404fcd7",
+      "sourceSha256": "10f7bc2b22e928f81ad8ad999e998db76c93839219ff0f12e34e5bffe2cf45e1",
       "treatment": "override"
     },
     {
@@ -518,7 +518,7 @@
     },
     {
       "path": "skills/arena/SKILL.md",
-      "sourceSha256": "04f79ee8239251bc0c8a9e92f895ebe7bff42e785a5f6ef8ed2dc34dae18e85d",
+      "sourceSha256": "24366948a9546dcb7dfc15a5cf7a4571edd917a8c1efef060b458a0fad608053",
       "treatment": "override"
     },
     {
@@ -638,7 +638,7 @@
     },
     {
       "path": "skills/poteto-mode/SKILL.md",
-      "sourceSha256": "67fd2c54fd25ebfae1e46db62c4b2e54f806a7ea9dfb6c83922de37e9b9635ea",
+      "sourceSha256": "7aa026dc1fad7db0ea1ff39171e6b768ee99d03a7f46d0b9cd38973511251d81",
       "treatment": "skill-adapted"
     },
     {
@@ -973,7 +973,7 @@
     },
     {
       "path": "skills/setup-pstack/SKILL.md",
-      "sourceSha256": "54ff000a23b5c7e2277be11a0ee1d6a2049a64fb1f59027288cf87ffc8759415",
+      "sourceSha256": "9347e6a17d41c92fd9d57e689c63d81defbd63df18dbcd5e9858ab03de5994ea",
       "treatment": "override"
     },
     {
@@ -998,7 +998,7 @@
     },
     {
       "path": "skills/statechart/SKILL.md",
-      "sourceSha256": "010b7b4532406739b1c3a426d1a45f02bb618a42561fc96b3976e064a7f8384d",
+      "sourceSha256": "ca7b3e43b1ddc4fb2425a33960f9390357323a869e1d921b6e2aff4f3004d55e",
       "treatment": "skill-adapted"
     },
     {
@@ -1033,7 +1033,7 @@
     },
     {
       "path": "skills/statechart/scripts/frontends/dot.ts",
-      "sourceSha256": "4eef9ec848557dcd01ca8dbbec75b71c0653c1b73583108bafbb6f559f6d677b",
+      "sourceSha256": "cd2e681ff58c759ddeaa17c2f3d4af1f0c3e71273566be555187b5d0e7767dac",
       "treatment": "copied"
     },
     {
@@ -1074,6 +1074,16 @@
     {
       "path": "skills/statechart/scripts/ir.ts",
       "sourceSha256": "5602beca4e4ac08421cfa07e4da989f0e75439f1d136cc923226909e771dc7ff",
+      "treatment": "copied"
+    },
+    {
+      "path": "skills/statechart/scripts/janitor.ts",
+      "sourceSha256": "defac41e4cbfca3044c5078c544a0667f857a610c500c5ec96cb3bfaeec7120b",
+      "treatment": "copied"
+    },
+    {
+      "path": "skills/statechart/scripts/kill.ts",
+      "sourceSha256": "058df69d1184029e55d7e81b4fd37a6dc8557c9208979fb7032482d5ab0db448",
       "treatment": "copied"
     },
     {
@@ -1128,7 +1138,7 @@
     },
     {
       "path": "skills/statechart/scripts/run.ts",
-      "sourceSha256": "751d97cfde3c241bfeed8913fc74a7a7cbc6acd3829e37a441016af3eb78f0e0",
+      "sourceSha256": "fb6ec4a1835a15e6e72df28bb932b8df5a4c04c5de6f9c270fd63ff5cd148dc7",
       "treatment": "override"
     },
     {
@@ -1138,7 +1148,7 @@
     },
     {
       "path": "skills/statechart/scripts/statechart.ts",
-      "sourceSha256": "1c653f05d0cd0f3298455701f36e3d7d1f837f93e6e642f7c20afb5d613c2d12",
+      "sourceSha256": "5d5feff7d78204c828a8e30d531d23419234a81a7149dc3e48efb08dd770d6c1",
       "treatment": "override"
     },
     {
@@ -1168,7 +1178,7 @@
     },
     {
       "path": "skills/statechart/scripts/test/cli.test.ts",
-      "sourceSha256": "fdd3154882a0c4505868973a9de133b3f5d2140f0ca9e0a9dcfd7b2cc55871df",
+      "sourceSha256": "7201a0eece44078a27f85880e2118c69bbfa072fbb9770af1db64442f03970a7",
       "treatment": "copied"
     },
     {
@@ -2998,7 +3008,7 @@
     },
     {
       "path": "skills/statechart/scripts/test/messages.test.ts",
-      "sourceSha256": "e7ca0ea446907074452df5388719598bb297d7f8ee50145b8b8f2a41c0c4c92f",
+      "sourceSha256": "70dc23d0a9c76e9949f052c8f426d35463a1416aca2457d09de544654d0f5721",
       "treatment": "copied"
     },
     {
